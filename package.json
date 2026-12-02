@@ -1,0 +1,13 @@
+{
+  "name": "prismkit",
+  "version": "1.0.0",
+  "description": "PrismKit - Privacy-first local-processing utility suite with cloud sync",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  }
+}
